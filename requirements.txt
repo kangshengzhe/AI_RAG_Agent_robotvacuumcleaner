@@ -1,0 +1,35 @@
+# Python 版本要求
+python_version >= 3.13
+
+# 核心 Web 界面
+streamlit==1.45.1
+
+# LangChain 大模型核心框架
+langchain==1.2.12
+langchain-core==1.2.20
+langchain-community==0.4.1
+langchain-chroma==1.1.0
+langgraph==1.1.3
+langsmith==0.7.20
+
+# 向量数据库 Chroma
+chromadb==1.5.5
+
+# 阿里通义千问 SDK
+dashscope==1.25.14
+
+# 配置文件处理
+pyyaml==6.0.2
+python-dotenv==1.1.0
+
+# 文件读取（PDF/CSV/文本）
+pypdf==6.9.2
+pandas==2.2.3
+
+# 基础数值计算
+numpy==2.1.3
+pyarrow==19.0.0
+
+# 其他依赖
+tenacity==9.0.0
+tqdm==4.67.1

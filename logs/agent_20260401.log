@@ -1,0 +1,23 @@
+2026-04-01 16:40:15,953 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-04-01 16:40:15,954 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-01 16:40:17,878 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_id
+2026-04-01 16:40:17,878 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-04-01 16:40:17,879 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_id调用成功
+2026-04-01 16:40:17,880 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-04-01 16:40:17,880 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 1007
+2026-04-01 16:40:19,238 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_current_month
+2026-04-01 16:40:19,238 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-04-01 16:40:19,239 - agent - INFO - middleware.py:26 - [tool monitor]工具get_current_month调用成功
+2026-04-01 16:40:19,240 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-04-01 16:40:19,240 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 2025-11
+2026-04-01 16:40:20,769 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fill_context_for_report
+2026-04-01 16:40:20,769 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-04-01 16:40:20,770 - agent - INFO - middleware.py:26 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-01 16:40:20,772 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-04-01 16:40:20,772 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-01 16:40:22,910 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fetch_external_data
+2026-04-01 16:40:22,911 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-11'}
+2026-04-01 16:40:22,913 - agent - INFO - agent_tools.py:84 - 外部数据加载完成
+2026-04-01 16:40:22,914 - agent - INFO - middleware.py:26 - [tool monitor]工具fetch_external_data调用成功
+2026-04-01 16:40:22,915 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息
+2026-04-01 16:40:22,915 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | {'特征': '55㎡一居 | 独居 | 复合地板', '效率': '覆盖率97%\\n高效', '耗材': '耗材良好', '对比': '优于88%小户型'}

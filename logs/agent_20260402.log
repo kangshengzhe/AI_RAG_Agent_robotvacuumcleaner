@@ -1,0 +1,5 @@
+2026-04-02 11:36:45,772 - agent - DEBUG - logger_handler.py:59 - 最详细的调试信息，只写文件，不打控制台
+2026-04-02 11:36:45,772 - agent - INFO - logger_handler.py:60 - 普通运行信息，控制台+文件都打
+2026-04-02 11:36:45,772 - agent - WARNING - logger_handler.py:61 - 警告信息，比如数据没找到
+2026-04-02 11:36:45,772 - agent - ERROR - logger_handler.py:62 - 错误信息，比如文件读取失败
+2026-04-02 11:36:45,772 - agent - CRITICAL - logger_handler.py:63 - 致命错误，程序要崩了

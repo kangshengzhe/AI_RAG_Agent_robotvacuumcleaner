@@ -1,0 +1,128 @@
+2026-03-31 14:32:13,241 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 14:32:13,241 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下如何保养
+2026-03-31 14:32:15,309 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_location
+2026-03-31 14:32:15,309 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 14:32:15,310 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-03-31 14:32:15,311 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 14:32:15,311 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 合肥
+2026-03-31 14:32:17,678 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_weather
+2026-03-31 14:32:17,679 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'city': '合肥'}
+2026-03-31 14:32:17,681 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-31 14:32:17,683 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 14:32:17,683 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风一级，AQI21，最近6小时降雨概率极低
+2026-03-31 14:32:21,082 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：rag_summarize
+2026-03-31 14:32:21,082 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'query': '扫地机器人在26摄氏度、50%湿度环境下的保养方法'}
+2026-03-31 14:32:26,961 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-31 14:32:26,963 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 14:32:26,963 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在26摄氏度、50%湿度环境下，扫地机器人的保养应遵循日常清洁规范：每次清扫后清空尘盒并冲洗晾干（避免暴晒），清理滚刷上缠绕的毛发和碎屑，用干软布擦拭各类传感器，若为扫拖一体机型还需清洗拖布并晾干。该环境温湿度适中，未超出常规使用范围，无需特殊处理，但应避免进入潮湿区域如卫生间。
+2026-03-31 14:38:25,258 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 14:38:25,259 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-03-31 14:38:28,252 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_id
+2026-03-31 14:38:28,252 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 14:38:28,253 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_id调用成功
+2026-03-31 14:38:28,254 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 14:38:28,254 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 1005
+2026-03-31 14:38:30,352 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_current_month
+2026-03-31 14:38:30,352 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 14:38:30,353 - agent - INFO - middleware.py:26 - [tool monitor]工具get_current_month调用成功
+2026-03-31 14:38:30,354 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 14:38:30,354 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 2025-01
+2026-03-31 14:38:32,404 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fill_context_for_report
+2026-03-31 14:38:32,404 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 14:38:32,405 - agent - INFO - middleware.py:26 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-31 14:38:32,406 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 14:38:32,406 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-31 14:38:35,583 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fetch_external_data
+2026-03-31 14:38:35,584 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-01'}
+2026-03-31 14:38:35,593 - agent - INFO - agent_tools.py:84 - 外部数据加载完成
+2026-03-31 14:38:35,593 - agent - WARNING - agent_tools.py:99 - [fetch_external_data]未能检索到用户：1005在2025-01的数据
+2026-03-31 14:38:35,593 - agent - INFO - middleware.py:26 - [tool monitor]工具fetch_external_data调用成功
+2026-03-31 14:38:35,595 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息
+2026-03-31 14:38:35,595 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 
+2026-03-31 15:36:57,207 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 15:36:57,208 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 在我当前所在位置的天气下，机器人如何保养
+2026-03-31 15:36:59,608 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_location
+2026-03-31 15:36:59,609 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 15:36:59,610 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-03-31 15:36:59,612 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 15:36:59,612 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 杭州
+2026-03-31 15:37:01,967 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_weather
+2026-03-31 15:37:01,967 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'city': '杭州'}
+2026-03-31 15:37:01,971 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-31 15:37:01,972 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 15:37:01,973 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风一级，AQI21，最近6小时降雨概率极低
+2026-03-31 15:37:06,148 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：rag_summarize
+2026-03-31 15:37:06,148 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'query': '晴天26度湿度50%环境下扫地机器人保养方法'}
+2026-03-31 15:37:11,054 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-31 15:37:11,056 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 15:37:11,056 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在晴天26度湿度50%环境下，扫地机器人保养应包括：每次清扫后清空尘盒并冲洗晾干（避免暴晒），清理滚刷缠绕物，用干软布擦拭传感器，若为扫拖一体则清洗拖布并晾干；每季度进行深度清洁机身、润滑轴承、检查水箱密封件（如适用）及更新固件。避免液体进入电路，勿在潮湿区域使用。
+2026-03-31 15:38:01,138 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 15:38:01,138 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | ...
+2026-03-31 15:38:34,770 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 15:38:34,771 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 在我当前所在位置的天气下，机器人如何保养
+2026-03-31 15:38:36,840 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_location
+2026-03-31 15:38:36,841 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 15:38:36,842 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-03-31 15:38:36,844 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 15:38:36,844 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 深圳
+2026-03-31 15:38:40,348 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_weather
+2026-03-31 15:38:40,348 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'city': '深圳'}
+2026-03-31 15:38:40,349 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-31 15:38:40,351 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 15:38:40,351 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风一级，AQI21，最近6小时降雨概率极低
+2026-03-31 15:38:43,744 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：rag_summarize
+2026-03-31 15:38:43,744 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'query': '扫地机器人在晴天26度50%湿度环境下的保养方法'}
+2026-03-31 15:38:47,750 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-31 15:38:47,752 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 15:38:47,753 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在晴天26度50%湿度环境下，扫地机器人的保养应遵循日常清洁规范：每次清扫后清空尘盒并冲洗晾干（避免暴晒），清理滚刷上的毛发和碎屑，用干软布擦拭传感器，若为扫拖一体机型还需清洗拖布并晾干。该环境温湿度适中，无需特殊处理，但应避免将机器人置于潮湿区域。
+2026-03-31 15:42:58,519 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 15:42:58,520 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 在我当前所在位置的天气下，机器人如何保养
+2026-03-31 15:43:01,362 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_location
+2026-03-31 15:43:01,363 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 15:43:01,364 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-03-31 15:43:01,399 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 15:43:01,399 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 深圳
+2026-03-31 15:43:04,116 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_weather
+2026-03-31 15:43:04,117 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'city': '深圳'}
+2026-03-31 15:43:04,118 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-31 15:43:04,652 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 15:43:04,653 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风一级，AQI21，最近6小时降雨概率极低
+2026-03-31 15:43:08,169 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：rag_summarize
+2026-03-31 15:43:08,170 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'query': '晴天26度湿度50%环境下扫地机器人保养建议'}
+2026-03-31 15:43:12,409 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-31 15:43:13,799 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 15:43:13,799 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在晴天26度湿度50%环境下，扫地机器人保养建议包括：每次清扫后清空尘盒并冲洗晾干（避免暴晒），清理滚刷上的毛发和碎屑，用干软布擦拭传感器，若为扫拖一体机型还需清洗拖布并晾干。该环境不属于潮湿区域，无需特别防潮处理，但仍应避免进入卫生间等潮湿地面。
+2026-03-31 18:24:55,276 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 18:24:55,277 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 生成我的使用报告
+2026-03-31 18:24:57,646 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_user_id
+2026-03-31 18:24:57,646 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 18:24:57,647 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_id调用成功
+2026-03-31 18:24:57,704 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 18:24:57,704 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 1010
+2026-03-31 18:25:00,579 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：get_current_month
+2026-03-31 18:25:00,579 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 18:25:00,579 - agent - INFO - middleware.py:26 - [tool monitor]工具get_current_month调用成功
+2026-03-31 18:25:00,669 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息
+2026-03-31 18:25:00,670 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 2025-01
+2026-03-31 18:25:04,490 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fill_context_for_report
+2026-03-31 18:25:04,490 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{}
+2026-03-31 18:25:04,491 - agent - INFO - middleware.py:26 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-31 18:25:04,788 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息
+2026-03-31 18:25:04,789 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-31 18:25:07,909 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：fetch_external_data
+2026-03-31 18:25:07,909 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'user_id': '1010', 'month': '2025-01'}
+2026-03-31 18:25:07,913 - agent - INFO - agent_tools.py:84 - 外部数据加载完成
+2026-03-31 18:25:07,913 - agent - INFO - middleware.py:26 - [tool monitor]工具fetch_external_data调用成功
+2026-03-31 18:25:09,367 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息
+2026-03-31 18:25:09,367 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | {'特征': '130㎡四居 | 三代同堂 | 通体砖', '效率': '覆盖率:82%\\n手动辅助清扫:3次/天\\n定时清扫使用率:60%', '耗材': '电池衰减:15%\\n边刷寿命:剩余45天', '对比': '大户型中操作便捷性低于同类20%'}
+2026-03-31 18:26:20,634 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 18:26:20,634 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 最贵的产品多少钱
+2026-03-31 18:28:23,489 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 18:28:23,490 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 你能干什么
+2026-03-31 18:28:57,471 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息
+2026-03-31 18:28:57,472 - agent - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 如何进行故障排查
+2026-03-31 18:28:59,407 - agent - INFO - middleware.py:21 - [tool monitor]执行工具：rag_summarize
+2026-03-31 18:28:59,407 - agent - INFO - middleware.py:22 - [tool monitor]传入参数：{'query': '扫地机器人故障排查方法'}
+2026-03-31 18:29:05,708 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-31 18:29:08,264 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息
+2026-03-31 18:29:08,265 - agent - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 扫地机器人常见故障排查方法包括：无法开机时检查电池电量并充电30分钟后再试，若仍无效则联系售后；无法连接充电座需确认电源正常、触点清洁，并手动对准回充；充电指示灯不亮应检查充电线和插座，排除电池或充电座故障；清扫中突然停止需查看是否被卡住、尘盒满或电量低；吸力变小应清理尘盒、滚刷、滤网及风道；拖地后有水渍可调小出水量或更换吸水性更好的拖布；APP连接异常需确保手机与机器人在同一WiFi下，重启设备并重新配对；APP显示离线应检查机器人是否开机及WiFi信号稳定性。
